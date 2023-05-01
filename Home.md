@@ -9,7 +9,7 @@
 > Abstraction
 
 
-[Attributes / Properties | (https://github.com/KateM80/2143-OOP-morgan/wiki/Attributes---Properties)]
+[Attributes] (https://github.com/KateM80/2143-OOP-morgan/wiki/Attributes---Properties)
 
 > Class
 
