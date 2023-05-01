@@ -11,54 +11,54 @@
 
 [Attributes](https://github.com/KateM80/2143-OOP-morgan/wiki/Attributes---Properties)
 
-> Class
+[Class](https://github.com/KateM80/2143-OOP-morgan/wiki/Class)
 
 
-> Class Variable
+[Class Variable](https://github.com/KateM80/2143-OOP-morgan/wiki/Class-Variable)
 
 
-> Composition
+[Composition](https://github.com/KateM80/2143-OOP-morgan/wiki/Composition)
 
 
-> Constructor
+[Constructor](https://github.com/KateM80/2143-OOP-morgan/wiki/Constructor)
 
 
-> Encapsulation
+[Encapsulation](https://github.com/KateM80/2143-OOP-morgan/wiki/Encapsulation)
 
 
-> Friends
+[Friends](https://github.com/KateM80/2143-OOP-morgan/wiki/Friends)
 
 
-> Inheritance
+[Inheritance](https://github.com/KateM80/2143-OOP-morgan/wiki/Inheritance)
 
 
-> Instance Variable
+[Instance Variable](https://github.com/KateM80/2143-OOP-morgan/wiki/Instance-Variable)
 
 
-> Member Variable
+[Member Variable](https://github.com/KateM80/2143-OOP-morgan/wiki/_new)
 
 
-> Method
+[Method](https://github.com/KateM80/2143-OOP-morgan/wiki/Method)
 
 
-> Multiple Inheritance
+[Multiple Inheritance](https://github.com/KateM80/2143-OOP-morgan/wiki/Multiple-Inheritance)
 
 
-> Object
+[Object](https://github.com/KateM80/2143-OOP-morgan/wiki/Object)
 
 
-> Overloading
+[Overloading](https://github.com/KateM80/2143-OOP-morgan/wiki/Overloading)
 
 
-> Polymorphism
+[Polymorphism](https://github.com/KateM80/2143-OOP-morgan/wiki/Polymorphism)
 
 
-> Public / Private / Protected
+[Access Modifiers](https://github.com/KateM80/2143-OOP-morgan/wiki/Access-modifiers)
 
 
-> Static
+[Static](https://github.com/KateM80/2143-OOP-morgan/wiki/Static)
 
 
-> Virtual
+[Virtual](https://github.com/KateM80/2143-OOP-morgan/wiki/Virtual)
 
 
