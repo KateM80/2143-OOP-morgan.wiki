@@ -1,0 +1,2 @@
+## Abstraction
+Concept in OOP that involves hiding the implantation of a system and provides only the necessary info to the user. In OOP this is often done through the use of classes. By using classes the User can use a class and its methods while not needing to understand its operation.   
