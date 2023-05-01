@@ -6,60 +6,60 @@
 
 ## Definitions
 
-#### Abstraction
+> Abstraction
 
 
-#### Attributes / Properties
+> Attributes / Properties
 
 
-#### Class
+> Class
 
 
-#### Class Variable
+> Class Variable
 
 
-#### Composition
+> Composition
 
 
-#### Constructor
+> Constructor
 
 
-#### Encapsulation
+> Encapsulation
 
 
-#### Friends
+> Friends
 
 
-#### Inheritance
+> Inheritance
 
 
-#### Instance Variable
+> Instance Variable
 
 
-#### Member Variable
+> Member Variable
 
 
-#### Method
+> Method
 
 
-#### Multiple Inheritance
+> Multiple Inheritance
 
 
-#### Object
+> Object
 
 
-#### Overloading
+> Overloading
 
 
-#### Polymorphism
+> Polymorphism
 
 
-#### Public / Private / Protected
+> Public / Private / Protected
 
 
-#### Static
+> Static
 
 
-#### Virtual
+> Virtual
 
 
